@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ruff_cache/
+inputs/
+results/
+figures/
+*.zip
+*.docx
+*.pdf

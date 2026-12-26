@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the analysis code."
+title: "Analysis code for host restriction, pseudogene burden and antiviral defence across 1,164 bacterial species"
+type: software
+version: "1.0.0"
+license: MIT
+doi: "10.5281/zenodo.25668417"
+repository-code: "https://github.com/kgurgen97/bacterial-defence-evolution"
+authors:
+  - family-names: Karapetyan
+    given-names: Gurgen
+    orcid: "https://orcid.org/0009-0005-5509-2576"
+  - family-names: Pepoyan
+    given-names: Astghik
+    orcid: "https://orcid.org/0000-0002-1935-5341"
